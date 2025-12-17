@@ -2,6 +2,8 @@
 
 This project implements machine learning models to predict the **significance** of earthquakes based on various geological features. It compares the performance of traditional regression models (Decision Tree, Random Forest, XGBoost) with a Deep Learning approach using a Multi-Layer Perceptron (MLP) and a baseline Linear Ridge Regression.
 
+**Contributors:** Vu Hai Nam Nguyen, Gia Phuc Tran, Anderson Zhang, Leo Chung
+
 ## Project Overview
 
 The goal is to predict the `sig` (significance) score of an earthquake using features such as magnitude, depth, and location. The workflow includes:
